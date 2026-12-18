@@ -1,0 +1,3 @@
+-r requirements-train.txt
+pytest>=7.4
+httpx>=0.27

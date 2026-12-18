@@ -1,0 +1,77 @@
+{
+  "model_version": "0.1.0",
+  "generated_at": "2026-12-18T15:07:30.816578+00:00",
+  "hardware": {
+    "machine": "x86_64",
+    "processor": "x86_64",
+    "python": "3.12.3",
+    "onnxruntime": "1.32.0",
+    "onnx": "1.24.0",
+    "threads": 1
+  },
+  "test_samples": 1200,
+  "models": {
+    "float32": {
+      "anomaly_bytes": 4310,
+      "rul_bytes": 3778,
+      "anomaly": {
+        "accuracy": 0.9983,
+        "precision": 0.9957,
+        "recall": 0.9957,
+        "f1": 0.9957,
+        "roc_auc": 1.0,
+        "threshold": 0.1
+      },
+      "rul": {
+        "mae_hours": 6.337,
+        "rmse_hours": 8.351,
+        "r2": 0.9875
+      },
+      "latency_single_ms": {
+        "iterations": 300,
+        "median_ms": 0.012,
+        "p95_ms": 0.013,
+        "p99_ms": 0.029,
+        "mean_ms": 0.013
+      },
+      "latency_batch32_ms": {
+        "iterations": 150,
+        "median_ms": 0.015,
+        "p95_ms": 0.019,
+        "p99_ms": 0.041,
+        "mean_ms": 0.017
+      }
+    },
+    "int8_dynamic": {
+      "anomaly_bytes": 4773,
+      "rul_bytes": 4063,
+      "anomaly": {
+        "accuracy": 0.9983,
+        "precision": 0.9957,
+        "recall": 0.9957,
+        "f1": 0.9957,
+        "roc_auc": 1.0,
+        "threshold": 0.1
+      },
+      "rul": {
+        "mae_hours": 6.385,
+        "rmse_hours": 8.378,
+        "r2": 0.9874
+      },
+      "latency_single_ms": {
+        "iterations": 300,
+        "median_ms": 0.013,
+        "p95_ms": 0.017,
+        "p99_ms": 0.041,
+        "mean_ms": 0.014
+      },
+      "latency_batch32_ms": {
+        "iterations": 150,
+        "median_ms": 0.016,
+        "p95_ms": 0.017,
+        "p99_ms": 0.018,
+        "mean_ms": 0.017
+      }
+    }
+  }
+}
